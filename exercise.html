@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 50 to 59</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 15px;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .box {
+            background: white;
+            padding: 20px;
+            margin: 15px auto;
+            width: 70%;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .question {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .code {
+            background: #f1f1f1;
+            padding: 10px;
+            border-radius: 8px;
+            font-family: monospace;
+            margin-top: 10px;
+            white-space: pre-wrap;
+            overflow-x: auto;
+        }
+        
+        button {
+            padding: 8px 14px;
+            margin-top: 8px;
+            border: none;
+            background: #4f46e5;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background: #3730a3;
+        }
+        
+        input {
+            padding: 8px;
+            width: 100%;
+            margin-top: 8px;
+        }
+        
+        img {
+            width: 100%;
+            max-width: 200px;
+            margin-top: 10px;
+            border-radius: 10px;
+        }
+        /* 📱 RESPONSIVE DESIGN */
+        
+        @media (max-width: 768px) {
+            .box {
+                width: 95%;
+                padding: 15px;
+            }
+            button {
+                width: 100%;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>DOM Exercises (50 to 59)</h1>
+
+    <!-- ================= EXERCISE 1 ================= -->
+    <div class="box">
+
+        <div class="question">
+            Exercise 1: Button click par text change karo
+        </div>
+
+        <p id="text">Hello</p>
+        <button onclick="changeText()">Click</button>
+
+        <div class="code">
+            HTML: &lt;p id="text"&gt;Hello&lt;/p&gt; &lt;button onclick="changeText()"&gt;Click&lt;/button&gt; JS: function changeText() { document.getElementById("text").innerHTML = "Hello kiswa"; }
+        </div>
+
+    </div>
+
+    <!-- ================= EXERCISE 2 ================= -->
+    <div class="box">
+
+        <div class="question">
+            Exercise 2: Input show karo (empty ho to alert)
+        </div>
+
+        <input type="text" id="input">
+        <button onclick="showme()">Show text</button>
+        <p id="result"></p>
+
+        <div class="code">
+            HTML: &lt;input type="text" id="input"&gt; &lt;button onclick="showme()"&gt;Show text&lt;/button&gt; JS: function showme() { let textshow = document.getElementById("input").value; if (textshow === "") { alert("Please Enter a value"); } else { document.getElementById("result").innerHTML
+            = textshow; } }
+        </div>
+
+    </div>
+
+    <!-- ================= EXERCISE 3 ================= -->
+    <div class="box">
+
+        <div class="question">
+            Exercise 3: Image change karo
+        </div>
+
+        <img src="./burger.jpg" id="img1">
+        <button onclick="changeImage()">Change</button>
+
+        <div class="code">
+            function changeImage() { document.getElementById("img1").src = "./handi.jpg"; }
+        </div>
+
+    </div>
+
+    <!-- ================= EXERCISE 4 ================= -->
+    <div class="box">
+
+        <div class="question">
+            Exercise 4: Google new tab me open
+        </div>
+
+        <a href="#">Go</a>
+        <button onclick="changeLink()">Click</button>
+
+        <div class="code">
+            function changeLink() { window.open("https://google.com", "_blank"); }
+        </div>
+
+    </div>
+
+    <!-- ================= EXERCISE 5 ================= -->
+    <div class="box">
+
+        <div class="question">
+            Exercise 5: Hover image change
+        </div>
+
+        <img src="./burger.jpg" id="before">
+
+        <div class="code">
+            let changeImg = document.getElementById("before"); changeImg.addEventListener("mouseover", function() { changeImg.src = "./handi.jpg"; }); changeImg.addEventListener("mouseout", function() { changeImg.src = "./burger.jpg"; });
+        </div>
+
+    </div>
+
+    <!-- ================= EXERCISE 6 ================= -->
+    <div class="box">
+
+        <div class="question">
+            Exercise 6: Button color change
+        </div>
+
+        <button onclick="changeColor()" id="button">Color Change</button>
+
+        <div class="code">
+            function changeColor() { let btn = document.getElementById("button"); btn.style.backgroundColor = "red"; btn.style.color = "white"; }
+        </div>
+
+    </div>
+
+    <script src="exercise.js"></script>
+
+</body>
+
+</html>
